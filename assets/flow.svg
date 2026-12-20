@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="How the module works">
+  <defs>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2456e5"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="a2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#a21caf"/></linearGradient>
+    <linearGradient id="a3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#db2777"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="a4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="1200" height="260" rx="20" fill="#f8fafc"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(40 50)">
+      <rect width="230" height="160" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="89" y="22" width="52" height="52" rx="14" fill="url(#a1)"/>
+      <path d="M104 40h22M104 48h22M104 56h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <text x="115" y="104" font-size="19" font-weight="700" fill="#0f172a">Your WHMCS</text>
+      <text x="115" y="128" font-size="14" fill="#64748b">Customer orders a</text>
+      <text x="115" y="146" font-size="14" fill="#64748b">.rz.pe domain</text>
+    </g>
+    <g transform="translate(340 50)">
+      <rect width="230" height="160" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="89" y="22" width="52" height="52" rx="14" fill="url(#a2)"/>
+      <text x="115" y="56" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#fff">{ }</text>
+      <text x="115" y="104" font-size="19" font-weight="700" fill="#0f172a">rzpe module</text>
+      <text x="115" y="128" font-size="14" fill="#64748b">Calls the Reseller API</text>
+      <text x="115" y="146" font-size="14" fill="#64748b">with your API key</text>
+    </g>
+    <g transform="translate(640 50)">
+      <rect width="230" height="160" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="89" y="22" width="52" height="52" rx="14" fill="url(#a3)"/>
+      <text x="115" y="56" font-size="20" font-weight="800" fill="#fff">rz</text>
+      <text x="115" y="104" font-size="19" font-weight="700" fill="#0f172a">rz.pe Registry</text>
+      <text x="115" y="128" font-size="14" fill="#64748b">Charges your wallet and</text>
+      <text x="115" y="146" font-size="14" fill="#64748b">creates the domain</text>
+    </g>
+    <g transform="translate(940 50)">
+      <rect width="220" height="160" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="84" y="22" width="52" height="52" rx="14" fill="url(#a4)"/>
+      <circle cx="110" cy="48" r="13" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M97 48h26M110 35c-6 7-6 19 0 26M110 35c6 7 6 19 0 26" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="110" y="104" font-size="19" font-weight="700" fill="#0f172a">Live in DNS</text>
+      <text x="110" y="128" font-size="14" fill="#64748b">Delegated to your</text>
+      <text x="110" y="146" font-size="14" fill="#64748b">nameservers in seconds</text>
+    </g>
+    <path d="M280 130h50" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ar)"/><path d="M580 130h50" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ar)"/><path d="M880 130h50" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ar)"/>
+  </g>
+</svg>

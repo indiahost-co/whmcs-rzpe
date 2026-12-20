@@ -1,0 +1,27 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-registrars",
+    "name": "rzpe",
+    "license": "proprietary",
+    "category": "registrar",
+    "description": {
+        "name": "rz.pe Registry",
+        "tagline": "Register and manage .rz.pe domains",
+        "short": "Official registrar module for authorised rz.pe resellers.",
+        "long": "Register, renew, transfer and manage .rz.pe domains through the rz.pe Reseller API: nameservers, private nameservers, contacts, privacy, transfer lock, auth codes and daily sync."
+    },
+    "logo": {
+        "filename": "logo.png"
+    },
+    "support": {
+        "homepage": "https://nic.rz.pe/",
+        "docs_url": "https://api.rz.pe/",
+        "email": "abuse@indiahost.co"
+    },
+    "authors": [
+        {
+            "name": "rz.pe Registry (IndiaHost Cloud Technologies OPC Private Limited)",
+            "homepage": "https://nic.rz.pe/"
+        }
+    ]
+}
